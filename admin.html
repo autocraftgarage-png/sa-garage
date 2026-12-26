@@ -19,7 +19,7 @@ if (!pin) {
   pin = prompt("Admin PIN टाका") || "";
   if (pin) localStorage.setItem("saPin", pin);
 }
-var id = new URLSearchParams(location.search).get("requestId") || "";
+var id = new URLSearchParams(location.search).get("requestId") || ""; 
 document.getElementById("app").src =
   base + "?key=" + encodeURIComponent(pin) + "&requestId=" + encodeURIComponent(id);
 </script>
